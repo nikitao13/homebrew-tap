@@ -1,25 +1,25 @@
 class Dog < Formula
   desc "Tiny 3D spinning, barking, chonky mini dachshund for your terminal"
   homepage "https://github.com/nikitao13/dog"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/nikitao13/dog/releases/download/v#{version}/dog-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "285d406edeec456255d5112f034643427037c59918ca903bb817b1c43441d03b"
+      sha256 "1a265c5fdf3d658a3e34c65ea69d489900be32ac147c5efbbc0e2b515bb62b67"
     end
 
     on_intel do
       url "https://github.com/nikitao13/dog/releases/download/v#{version}/dog-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "70627350803409eb9268960233ca4cd6b6af19dae0a782ae4d17a6ffeca08cdd"
+      sha256 "5528378d3ee2b21869f82d226b7b5c91c31db1c92606b9f0af08aad89311d9dc"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/nikitao13/dog/releases/download/v#{version}/dog-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bb98149306ed6880ec5b81e0350cd2b4836645fbb85c017e8696de25de98b8f8"
+      sha256 "8d5df831e730c8219e39717004ab356d7d6d083613dd2ef2863ace5ea6257ed5"
     end
   end
 
